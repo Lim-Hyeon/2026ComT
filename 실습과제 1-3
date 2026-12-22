@@ -1,6 +1,6 @@
-a = float(input("a (가로) = "))
-b = float(input("b (세로) = "))
-h = float(input("c (높이) = "))
+a = float(input("a = "))
+b = float(input("b = "))
+h = float(input("c = "))
 pi = float(3.14)
 
 SQ = (a*a)
