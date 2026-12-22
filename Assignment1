@@ -1,0 +1,8 @@
+num=int(input("참석자의 수를 입력하시오 : "))
+chi = 1*25
+beer = 2*num
+cake = 4*num
+
+print("치킨의 수 : ",chi)
+print("맥주의 수 : ",beer)
+print("케익의 수 : ",cake)
