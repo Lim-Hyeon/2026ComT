@@ -1,5 +1,5 @@
 num=int(input("참석자의 수를 입력하시오 : "))
-chi = 1*25
+chi = 1*num
 beer = 2*num
 cake = 4*num
 
