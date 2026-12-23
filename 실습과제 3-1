@@ -1,4 +1,4 @@
-num = float(input("2진수 입력(3자리 입력하세요) : "))
+num = float(input("2진수 입력(세자리 입력하세요) : "))
 num1 = int(num//100)
 num1_1 = num%100
 num2 = int(num1_1//10)
