@@ -1,9 +1,11 @@
-num = float(input("2진수 입력(세자리 입력하세요) : "))
-num1 = num//100*4
-num2 = num//10%10*2
-num3 = num//1%10*1
+num = float(input("2진수 입력(세자리,소수점 둘째자리를 입력하세요) : ")) * 100
+num1 = num//10000*4
+num2 = num//1000%10*2
+num3 = num//100%10*1
+num4 = num//10%10*0.5
+num5 = num//1%10*0.25
 
-result = num1+num2+num3
+result = num1+num2+num3+num4+num5
 
-print(num1, num2, num3)
+print(num1, num2, num3, num4, num5)
 print(result)
