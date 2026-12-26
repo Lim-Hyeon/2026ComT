@@ -1,15 +1,13 @@
 import turtle
 t = turtle.Turtle()
 t.shape('turtle')
-t.speed(10)
+t.speed(0)
 
-def move(x,y):
+def rect(x,y,w,h,color):
     t.penup()
     t.goto(x,y)
+    t.setheading(0)
     t.pendown()
-
-
-def rect(w,h,color):
     t.fillcolor(color)
     t.begin_fill()
     t.forward(w/2)
@@ -22,31 +20,92 @@ def rect(w,h,color):
     t.left(90)
     t.forward(w/2)
     t.end_fill()
+    t.setheading(0)
+    t.penup()
     
+def building(x,y,w,h,color):
+    rect(x,y,w,h,color)
+    rect(x,y,w*0.25,h*0.15,'gold')
+    rect(x-w*0.22,y+h*0.35,w*0.2,h*0.12,'skyblue')
+    rect(x+w*0.22,y+h*0.35,w*0.2,h*0.12,'skyblue')
+    rect(x-w*0.22,y+h*0.65,w*0.2,h*0.12,'skyblue')
+    rect(x+w*0.22,y+h*0.65,w*0.2,h*0.12,'skyblue')
     
-    t.fillcolor('skyblue')
+def tree(x,y,w,h):
+    rect(x,y,w,h,'brown')
+    
+    t.penup()
+    t.goto(x,y+h)
+    t.setheading(0)
+    t.pendown()
+    t.fillcolor('green')
     t.begin_fill()
-    t.forward(20)
-    t.left(90)
-    t.forward(60)
-    t.left(90)
-    t.forward(40)
-    t.left(90)
-    t.forward(60)
-    t.left(90)
-    t.forward(20)
+    t.forward(w*1.5)
+    t.left(120)
+    t.forward(w*3)
+    t.left(120)
+    t.forward(w*3)
+    t.left(120)
+    t.forward(w*1.5)
     t.end_fill()
-
-
-move(0,-350)
-base()
-move(0,-350)
-bul(100,500,'blue')
-move(-350,-350)
-bul(200,300,'red')
-move(350,-350)
-bul(600,600,'green')
-
-
     
+    t.penup()
+    t.goto(x,y+h+w*1.4)
+    t.setheading(0)
+    t.pendown()
+    t.fillcolor('green')
+    t.begin_fill()
+    t.forward(w*1.2)
+    t.left(120)
+    t.forward(w*2.4)
+    t.left(120)
+    t.forward(w*2.4)
+    t.left(120)
+    t.forward(w*1.2)
+    t.end_fill()
+    t.penup()
+    
+def lamp(x,y):
+    rect(x,y,10,70,'gray')
+    t.penup()
+    t.goto(x,y+60)
+    t.setheading(0)
+    t.pendown()
+    t.fillcolor('yellow')
+    t.begin_fill()
+    t.circle(10)
+    t.end_fill()
+    t.penup()
 
+
+rect(0, -400, 900, 800, 'black')
+rect(0, -350, 900, 120, 'gray')
+
+
+rect(-250, -295, 140, 10, 'yellow')
+rect(0, -295, 140, 10, 'yellow')
+rect(250, -295, 140, 10, 'yellow')
+
+
+building(-260, -230, 130, 260, 'purple')
+building(-80, -230, 150, 340, 'red')
+building(160, -230, 140, 290, 'navy')
+
+
+tree(-380, -230, 25, 55)
+tree(45, -230, 25, 50)
+tree(340, -230, 30, 60)
+
+
+lamp(-175, -230)
+lamp(260, -230)
+
+t.penup()
+t.goto(400,350)
+t.pendown()
+t.fillcolor('yellow')
+t.begin_fill()
+t.circle(100)
+t.end_fill()
+t.penup()
+t.hideturtle()
