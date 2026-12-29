@@ -1,0 +1,48 @@
+tall = float(input("키를 입력하세요 : "))
+        
+if tall >= 135.0:
+        print("T익스프레스 이용이 가능합니다.")
+else:
+        print("T익스프레스 이용이 어렵습니다.")
+num = int(input("정수를 입력하세요 : "))
+
+if num%2 == 0:
+    print("입력하신 정수는 짝수입니다.")
+    
+else:
+    print("입력하신 정수는 홀수입니다.")
+cost = float(input("상품 가격을 입력하세요 : "))
+
+if cost >= 100000:
+    result = cost*(1-0.2)
+    print("결제 가격은",result,"원 입니다.")
+
+else:
+    print("결제 가격은",cost,"원 입니다.")
+score = float(input("점수를 입력하세요 : "))
+
+if 100>= score >=90:
+    print("A학점 입니다.")
+    
+elif score >=80:
+    print("B학점 입니다.")
+    
+elif score >=70:
+    print("C학점 입니다.")
+    
+else:
+    print("너는 나가라 그냥")
+age = int(input("나이를 입력하세요 : "))
+par = input("부모님 동반(o/x로 대답하세요.) : ")
+
+if age > 19:
+    print("청소년 관람불가 영화 관람 가능.")
+    
+if 19 >= age > 15:
+    print("15세 이상 영화 관람 가능.")
+
+if par == o :
+    print("15세 이상 영화 관람 가능.")
+    
+if par == x:
+    print("15세 이상 영화 관람 불가.")
