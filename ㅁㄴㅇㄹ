@@ -1,0 +1,62 @@
+# 1부터 100까지 모든 숫자 출력하는 방법 2가지
+for i in range(10):
+    print(i+1)
+i = 1
+while i <11:
+    print(i)
+    i = i +1
+
+#1부터 100까지 홀수만 출력하는 방법 6가지
+for i in range(1,101,2):
+    print(i)
+i = 1
+while i < 101:
+    print(i)
+    i = i+2
+for i in range(1,101):
+    if i % 2 == 1:
+        print(i)
+i = 1
+while i < 101:
+    if i % 2 == 1:
+        print(i)
+    i = i+1
+for i in range(1,51):
+    print(2*i-1)
+i = 1
+while i < 51:
+    print(2*i-1)
+    i = i+1
+    
+#입력받은 숫자의 구구단 출력하는 방법 2가지
+num = int(input('숫자를 입력하세요 : '))
+for i in range(1,10):
+    result = num*i
+    print(result)
+i = 1
+while i < 10:
+    result = num*i
+    print(result)
+    i = i+1  
+#교수님 방법
+for i in range(1,10):
+    print(f"{num} X {i} = {num*i}")    
+i = 1
+while i < 10:
+    print(f"{num} X {i} = {num*i}")
+    i = i+1
+
+#입력받은 숫자를 제외한 구구단 출력하는 방법 2가지
+num = int(input("숫자를 입력하세요 : "))
+for i in range(1,10):
+    for j in range(1,10):
+        if i ==num :
+            break
+        print(f"{i} X {j} = {i*j}")  
+i = 1
+while i < 10:
+    while j < 10:
+        print(f"{i} X {j} = {i*j}")
+        i = i+1
+        if i ==num:
+            break
