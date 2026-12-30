@@ -75,3 +75,9 @@ while i < 10:
         i = i+1
         if i ==num:
             break
+
+import random
+
+print(random.random())
+print(random.randint(1,9))
+print(random.choice(['앞','뒤']))
