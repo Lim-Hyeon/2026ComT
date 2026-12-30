@@ -1,3 +1,18 @@
+age = int(input("나이를 입력하세요 : "))
+par = input("부모님 동반 여부 : ")
+if age > 19:
+    print('영화 관람 가능')
+if age <=19:
+    print('영화 관람 불가')
+if 19>= age >=15:
+    print('15세 이상 영화 관람 가능')
+if age <= 15 and par =='o':
+    print('15세 이상 영화 관람 가능')
+if age <= 15 and par =='x':
+    print('15세 이상 영화 관람 불가')
+
+
+
 # 1부터 100까지 모든 숫자 출력하는 방법 2가지
 for i in range(10):
     print(i+1)
