@@ -1,0 +1,28 @@
+import random
+age = int(input('나이를 입력하세요 : '))
+
+if age >= 16:
+    print('야간 대여 가능')
+    ans = input('보너스 이벤트를 진행합니다. 앞,뒤 선택하세요 : ')
+    print(random.choice(['앞','뒤']))
+    coin = random.choice(['앞','뒤'])
+    if ans == coin:
+        print('보너스에 당첨되셧습니다. 무료로 이용가능합니다.')
+        print('안전운전 하세요.')
+    else:
+        print('보너스 당첨에 실패하였습니다. 이용로 1000원 입니다.')
+        cost = 1000
+        pay = int(input('금액을 지불하세요 : '))
+        while pay < cost:
+            pay = int(input('1000원을 투입해주세요 : '))
+        print('안전운전 하세요.')
+
+if 15 >= age >=10:
+    par = input('부모님 동반 (예,아니오로 대답하세요) : ')
+    if par == '예':
+        print('야간 대여 가능')
+    if par == '아니오':
+        print('야간 대여 불가')
+        
+if age <= 9:
+    print('야간 대여 불가')
