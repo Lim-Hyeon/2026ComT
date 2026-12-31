@@ -11,8 +11,6 @@ if age <= 15 and par =='o':
 if age <= 15 and par =='x':
     print('15세 이상 영화 관람 불가')
 
-
-
 # 1부터 100까지 모든 숫자 출력하는 방법 2가지
 for i in range(10):
     print(i+1)
@@ -77,7 +75,47 @@ while i < 10:
             break
 
 import random
-
 print(random.random())
 print(random.randint(1,9))
 print(random.choice(['앞','뒤']))
+
+#버블 정렬 기본판
+data = [8,1,4,3,5,2,7,9,6,4,0,1,2]
+for j in range(len(data)):
+    for i in range(len(data)-1):
+        if data[i] > data[i+1]:
+            data[i],data[i+1] = data[i+1],data[i]
+print(data)
+
+
+#아이디,비번 판별기
+real_id = '123'
+real_pw = '456'
+while True:
+    my_id = input('아이디를 입력하세요 : ')
+    my_pw = input('비밀번호를 입력하세요 : ')
+    if my_id == '':
+        print('아이디가 없습니다. 아이디를 입력해주세요.')
+    elif my_pw == '':
+        print('비밀번호가 없습니다. 비밀번호를  입력해주세요.')
+    elif real_id == my_id and real_pw == my_pw:
+        print('로그인 되었습니다.')
+        break
+    else:
+        print('아이디 혹은 비밀번호를 확인해주세요.')
+
+#로또 번호 생성(중복없이)
+import random
+lotto = []
+while len(lotto) < 6:
+    num = random.randint(1,45)
+    check = True
+    for x in lotto:
+        if x == num:
+            check = False
+    if check == True:
+        lotto.append(num)
+print(lotto)
+
+##극단적인 예시
+print(random.sample(range(1,46),6))
